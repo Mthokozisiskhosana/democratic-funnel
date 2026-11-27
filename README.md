@@ -11,12 +11,14 @@ representation, but this data is spread across multiple systems, in a mix of liv
 dashboards, downloadable files, and geographic atlases, rarely combined into a single 
 coherent picture.
 
-##Question
+## Question
+
 Which municipalities are most at risk of low turnout on 4 November 2026
 — and in each one, is the problem getting people registered, or getting
 registered people to vote?
 
-##Solution
+## Solution
+
 Combining Census 2022, the IEC registration dashboard, historical results, and
 geographic data, we decompose each municipality's participation shortfall into a
 registration leak and a turnout leak, with a dedicated youth lens. We then forecast
