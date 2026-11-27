@@ -2,7 +2,8 @@
 # The Democratic Funnel
 **Where local democracy leaks before 4 November 2026** — Team UL, DIRISA Student Datathon Challenge 2026
 
-##Background
+## Background
+
 South Africa heads to the polls for Local Government Elections on 4 November 2026. The 
 Electoral Commission of South Africa (IEC) and related government portals publish 
 extensive data on voter registration, election results, party registration, and ward 
